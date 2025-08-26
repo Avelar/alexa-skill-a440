@@ -1,0 +1,18 @@
+cat > .gitignore << 'EOF'
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Vercel CLI (metadados locais)
+.vercel/
+
+# Node (se usar scripts/CLI)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Env (se algum dia usar)
+.env
+.env.*
+EOF
